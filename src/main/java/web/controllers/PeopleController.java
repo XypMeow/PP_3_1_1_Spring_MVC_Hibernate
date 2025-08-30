@@ -1,15 +1,13 @@
 package web.controllers;
 
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
-import web.dao.PersonDAOImpl;
 import web.models.Person;
 import web.services.PersonService;
-
-import javax.validation.Valid;
 
 @Controller
 @RequestMapping("/people")
